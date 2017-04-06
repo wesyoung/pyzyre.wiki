@@ -10,9 +10,7 @@ $ echo 'deb http://download.opensuse.org/repositories/network:/messaging:/zeromq
 $ apt-get update
 $ apt-get install -y aptitude python-pip python-dev git htop virtualenvwrapper python2.7 python-virtualenv cython git \
     build-essential libtool pkg-config autotools-dev autoconf automake cmake libpcre3-dev valgrind libffi-dev zip \
-    uuid-dev libzmq5-dev zyre
-
-$ ldconfig
+    uuid-dev libzmq5-dev libczmq-dev libzyre-dev zyre
 
 $ pip install pip --upgrade
 $ pip install pyzmq --no-binary :all:
