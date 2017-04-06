@@ -13,6 +13,7 @@ $ apt-get install -y aptitude python-pip python-dev git htop virtualenvwrapper p
     uuid-dev libzmq5-dev libczmq-dev libzyre-dev zyre
 
 $ pip install pip --upgrade
-$ pip install pyzmq==16.0.2 --no-binary :all:
-$ pip install pyzyre --no-binary :all:
+$ pip install cython>=0.2
+$ pip install https://github.com/minrk/pyzmq/archive/873bd714dcab721914526b70967041126338b158.zip
+$ pip install pyzyre --no-binary
 ```
