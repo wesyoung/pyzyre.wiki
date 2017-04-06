@@ -16,4 +16,5 @@ ldconfig
 
 pip install pip --upgrade
 pip install pyzmq --no-binary :all:
+pip install pyzyre
 ```
