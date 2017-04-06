@@ -6,6 +6,6 @@ $ yum install -y gcc python-pip python-devel git libffi-devel openssl-devel htop
     python-virtualenvwrapper uuid-devel uuid libuuid-devel zyre-devel
 
 $ pip install pip --upgrade
-$ pip install pyzmq==16.0.2 --no-binary :all:
-$ pip install pyzyre
+$ pip install https://github.com/minrk/pyzmq/archive/873bd714dcab721914526b70967041126338b158.zip
+$ pip install pyzyre --no-binary
 ```
