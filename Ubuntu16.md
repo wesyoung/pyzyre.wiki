@@ -14,5 +14,5 @@ $ apt-get install -y aptitude python-pip python-dev git htop virtualenvwrapper p
 
 $ pip install pip --upgrade
 $ pip install pyzmq --no-binary :all:
-$ pip install pyzyre
+$ pip install pyzyre --no-binary :all:
 ```
