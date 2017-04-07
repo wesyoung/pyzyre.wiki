@@ -10,5 +10,6 @@ $ yum install -y gcc python-pip python-devel git libffi-devel openssl-devel htop
     python-virtualenvwrapper uuid-devel uuid libuuid-devel zyre-devel
 
 $ pip install pip --upgrade
+$ pip install cython>=0.2
 $ pip install pyzmq pyzyre --no-binary :all:
 ```
