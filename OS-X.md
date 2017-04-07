@@ -1,6 +1,5 @@
 ```
 $ brew install czmq zyre
-$ pip install pyzmq --no-binary :all:
-$ pip install pyzyre
+$ pip install pyzmq pyzyre --no-binary :all:
 $ zyre-chat -h
 ```
