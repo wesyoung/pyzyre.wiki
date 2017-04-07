@@ -1,4 +1,6 @@
-# Install
+# Getting Started
+* install the necessary DRAFT libraries from the daily build repo's for libzmq, czmq and zyre.
+* install the pyzyre source (not the wheel)
 
 ```
 $ wget -nv http://download.opensuse.org/repositories/network:messaging:zeromq:git-draft/xUbuntu_16.04/Release.key -O Release.key
