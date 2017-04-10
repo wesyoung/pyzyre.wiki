@@ -19,6 +19,7 @@ $ pip install pyzmq pyzyre --no-binary :all:
 ```
 
 ## WITHOUT System Wide Libraries
+* Compile and embed the shared libraries within `site-packages/czmq|zyre`
 ```
 $ yum -y update
 $ yum install -y gcc python-pip python-devel git libffi-devel openssl-devel htop git "@Development Tools" sqlite-devel \
