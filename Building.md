@@ -1,0 +1,11 @@
+# SDIST
+```
+$ pip install -r dev_requirements.txt
+$ python setup.py sdist
+```
+
+# Wheel
+```
+$ pip install -r dev_requirements.txt
+$ PYZYRE_COMPILE=1 python setup.py build_ext bdist_wheel
+```
