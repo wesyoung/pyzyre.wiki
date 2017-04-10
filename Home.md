@@ -12,6 +12,9 @@ $ yum install -y gcc python-pip python-devel git libffi-devel openssl-devel htop
 
 $ pip install pip --upgrade
 $ pip install cython>=0.2
+
+# pyzmq work-around - https://github.com/zeromq/pyzmq/pull/1001
+$ pip install https://github.com/minrk/pyzmq/archive/873bd714dcab721914526b70967041126338b158.tar.gz
 $ pip install pyzmq pyzyre --no-binary :all:
 ```
 
