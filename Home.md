@@ -1,5 +1,5 @@
 # Getting Started
-* install the necessary DRAFT libraries from the daily build repo's for libzmq, czmq and zyre.
+* install the necessary DRAFT libraries for zyre, czmq and zmq.
 * install the pyzyre source (not the wheel)
 
 ```
