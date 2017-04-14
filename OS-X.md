@@ -1,4 +1,5 @@
 ```
+$ brew install autoconf
 $ brew install zeromq
 $ brew install czmq --HEAD --with-drafts
 $ brew install zyre --HEAD --with-drafts
