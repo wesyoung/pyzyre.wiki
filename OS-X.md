@@ -1,3 +1,4 @@
+* Currently only works with py2 *
 ```
 $ brew install autoconf
 $ brew install zeromq
