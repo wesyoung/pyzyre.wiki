@@ -1,14 +1,16 @@
 # Getting Started
-## Ubuntu16 LTS
-* install the necessary DRAFT libraries for zyre, czmq and zmq.
-* install the pyzyre source (not the wheel)
+Checkout the [Ansible example](https://github.com/barely3am/zyre-ansible)
 
 ```
-$ wget -O /etc/yum.repos.d/zeromq-draft.repo http://download.opensuse.org/repositories/network:messaging:zeromq:git-draft/RHEL_7/network:messaging:zeromq:git-draft.repo
+$ wget -nv http://download.opensuse.org/repositories/network:/messaging:/zeromq:/git-draft/xUbuntu_16.04/Release.key -O Release.key
+$ apt-key add - < Release.key
 
-$ yum -y update
-$ yum install -y gcc python-pip python-devel git libffi-devel openssl-devel htop git "@Development Tools" sqlite-devel \
-    python-virtualenvwrapper uuid-devel uuid libuuid-devel zyre-devel
+$ echo 'deb http://download.opensuse.org/repositories/network:/messaging:/zeromq:/git-draft/xUbuntu_16.04/ /' | sudo tee /etc/apt/sources.list.d/zeromq.list
+
+$ apt-get update
+$ apt-get install -y aptitude python-pip python-dev git htop virtualenvwrapper python2.7 python-virtualenv cython git \
+    build-essential libtool pkg-config autotools-dev autoconf automake cmake libpcre3-dev valgrind libffi-dev zip \
+    uuid-dev libzyre-dev
 
 $ pip install cython>=0.2
 $ pip install pyzyre
