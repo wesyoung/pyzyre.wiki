@@ -1,5 +1,5 @@
 # Getting Started
-Checkout the [Ansible example](https://github.com/wesyoung/zyre-gateway-role)
+Checkout the [Ansible example](https://github.com/wesyoung/zyre-ansible)
 
 ```
 $ wget -nv http://download.opensuse.org/repositories/network:/messaging:/zeromq:/git-draft/xUbuntu_16.04/Release.key -O Release.key
@@ -12,7 +12,8 @@ $ apt-get install -y aptitude python-pip python-dev git htop virtualenvwrapper p
     build-essential libtool pkg-config autotools-dev autoconf automake cmake libpcre3-dev valgrind libffi-dev zip \
     uuid-dev libzyre-dev
 
-$ pip install pip --upgrade
 $ pip install cython>=0.2
-$ pip install pyzmq pyzyre --no-binary :all:
+$ pip install pyzyre
+# for some reason pyzmq requires re-install, needs to be fixed
+$ pip install pyzmq --no-binary pyzyre
 ```
